@@ -1,0 +1,2 @@
+what is nodejs?
+node.js is the Javascript  run time environment which runs outside of the browser.
